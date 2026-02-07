@@ -1,0 +1,144 @@
+.page {
+    min-height: 100vh;
+}
+
+.hero {
+    background: linear-gradient(rgba(40, 167, 69, 0.85), rgba(33, 136, 56, 0.9)), url('/images/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    color: var(--color-white);
+    padding: var(--spacing-3xl) 0 var(--spacing-xl);
+    text-align: center;
+}
+
+.hero h1 {
+    color: var(--color-white);
+    margin-bottom: var(--spacing-md);
+}
+
+.subtitle {
+    font-size: 1.125rem;
+    opacity: 0.95;
+    margin-bottom: var(--spacing-sm);
+}
+
+.registerBanner {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    color: var(--color-white);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-xl);
+    box-shadow: var(--shadow-lg);
+}
+
+.registerBanner h3 {
+    color: var(--color-white);
+    margin-bottom: var(--spacing-xs);
+}
+
+.registerBanner p {
+    opacity: 0.95;
+    margin: 0;
+}
+
+.contentGrid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: var(--spacing-xl);
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.jobsContainer {
+    flex: 1;
+}
+
+.jobsHeader {
+    margin-bottom: var(--spacing-lg);
+}
+
+.jobsHeader h2 {
+    margin-bottom: var(--spacing-xs);
+}
+
+.jobsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.jobCard {
+    transition: all var(--transition-base);
+}
+
+.jobCard:hover {
+    border-color: var(--color-primary);
+}
+
+.jobHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: var(--spacing-md);
+}
+
+.jobTitle {
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-primary);
+}
+
+.jobDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--color-gray-200);
+}
+
+.jobDetails p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.jobFooter {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+@media (max-width: 1024px) {
+    .contentGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        order: 1;
+    }
+
+    .jobsContainer {
+        order: 0;
+    }
+
+    .registerBanner {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--spacing-md);
+    }
+}
+
+@media (max-width: 768px) {
+    .jobFooter {
+        flex-direction: column;
+    }
+
+    .jobFooter .btn {
+        width: 100%;
+    }
+}

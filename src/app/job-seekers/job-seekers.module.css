@@ -1,0 +1,289 @@
+.jobSeekersPage {
+    background: var(--bg-primary);
+}
+
+.hero {
+    background: linear-gradient(135deg, rgba(255, 114, 0, 0.90) 0%, rgba(22, 163, 74, 0.88) 100%),
+        url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1920&q=80') center/cover;
+    color: white;
+    padding: 120px 0 80px;
+    text-align: center;
+    position: relative;
+    background-attachment: fixed;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.heroSubtitle {
+    font-size: 20px;
+    opacity: 0.9;
+    margin-bottom: 24px;
+}
+
+.heroDescription {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+.heroButtons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.categories {
+    padding: 80px 0;
+}
+
+.sectionTitle {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 16px;
+    color: var(--text-primary);
+}
+
+.sectionSubtitle {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 48px;
+    font-size: 18px;
+}
+
+.categoryGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 48px;
+}
+
+.categoryCard {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.categoryCard:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.categoryHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.categoryIcon {
+    font-size: 40px;
+}
+
+.demand {
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background: var(--accent-lightest);
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.categoryCard h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.categoryHindi {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.jobList {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+}
+
+.jobList li {
+    padding: 6px 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.categoryLink {
+    display: inline-block;
+    color: var(--secondary-color);
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 12px;
+    transition: color 0.3s;
+}
+
+.categoryLink:hover {
+    color: var(--primary-color);
+}
+
+.benefits {
+    padding: 80px 0;
+    background: var(--bg-secondary);
+}
+
+.benefitsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.benefitCard {
+    background: white;
+    padding: 40px 24px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.benefitIcon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.benefitCard h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.benefitHindi {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.benefitCard p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.howItWorks {
+    padding: 80px 0;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin-top: 48px;
+    flex-wrap: wrap;
+}
+
+.step {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    text-align: center;
+    padding: 32px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+}
+
+.stepNumber {
+    width: 60px;
+    height: 60px;
+    background: var(--secondary-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 auto 20px;
+}
+
+.step h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.stepHindi {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.step p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.stepArrow {
+    font-size: 32px;
+    color: var(--secondary-color);
+    font-weight: 300;
+}
+
+.cta {
+    padding: 80px 0;
+    background: var(--accent-lightest);
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+.cta p {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 100px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .sectionTitle {
+        font-size: 28px;
+    }
+
+    .categoryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .stepArrow {
+        transform: rotate(90deg);
+    }
+
+    .steps {
+        flex-direction: column;
+    }
+}

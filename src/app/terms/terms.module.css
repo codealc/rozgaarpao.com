@@ -1,0 +1,98 @@
+.termsPage {
+    min-height: 100vh;
+    padding-top: 80px;
+    background: var(--bg-primary);
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+.termsPage h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.lastUpdated {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 48px;
+    font-size: 14px;
+}
+
+.section {
+    margin-bottom: 40px;
+}
+
+.section h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.section h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 20px 0 12px;
+}
+
+.section p {
+    line-height: 1.8;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+.hindi {
+    color: var(--text-secondary);
+    font-style: italic;
+    padding-left: 20px;
+    border-left: 3px solid var(--accent-color);
+}
+
+.section ul,
+.section ol {
+    margin-left: 24px;
+    margin-bottom: 16px;
+}
+
+.section li {
+    line-height: 1.8;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.section strong {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .termsPage {
+        padding-top: 70px;
+    }
+
+    .container {
+        padding: 40px 20px;
+    }
+
+    .termsPage h1 {
+        font-size: 28px;
+    }
+
+    .section h2 {
+        font-size: 20px;
+    }
+
+    .section h3 {
+        font-size: 16px;
+    }
+}

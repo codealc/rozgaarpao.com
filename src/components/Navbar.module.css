@@ -1,0 +1,195 @@
+.navbar {
+    background: var(--color-white);
+    box-shadow: var(--shadow-md);
+    position: sticky;
+    top: 0;
+    z-index: var(--z-sticky);
+    padding: 1rem 0;
+}
+
+.navContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-xl);
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    transition: transform var(--transition-base);
+    flex-shrink: 0;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.logoIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logoText {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.logoTitle {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-primary);
+}
+
+.logoSubtitle {
+    font-size: 0.75rem;
+    color: var(--color-gray-700);
+    font-weight: 600;
+}
+
+.navLinks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.navGroup {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.navLink {
+    color: var(--color-gray-900);
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.5rem 0;
+    transition: color var(--transition-base);
+    white-space: nowrap;
+}
+
+.navLink:hover {
+    color: var(--color-primary);
+}
+
+.navActions {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-shrink: 0;
+    align-items: center;
+}
+
+/* Join Us Button */
+.joinUsBtn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #0052A3 0%, #0066cc 100%);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 14px rgba(0, 82, 163, 0.3);
+    margin-left: 8px;
+}
+
+.joinUsBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 82, 163, 0.4);
+    background: linear-gradient(135deg, #003d7a 0%, #0052A3 100%);
+}
+
+.joinUsIcon {
+    font-size: 1.1rem;
+}
+
+.joinUsText {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.joinUsTitle {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.joinUsSubtitle {
+    font-size: 0.65rem;
+    opacity: 0.9;
+}
+
+.mobileMenuButton {
+    display: none;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-gray-900);
+    padding: 0.5rem;
+}
+
+.mobileMenu {
+    display: none;
+}
+
+/* Mobile Styles */
+@media (max-width: 1024px) {
+    .navLinks {
+        display: none;
+    }
+
+    .navActions {
+        display: none;
+    }
+
+    .mobileMenuButton {
+        display: block;
+    }
+
+    .mobileMenu {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        padding: var(--spacing-md) 0;
+        border-top: 1px solid var(--color-gray-200);
+        margin-top: var(--spacing-md);
+    }
+
+    .mobileLink {
+        padding: 0.75rem;
+        color: var(--color-gray-900);
+        font-weight: 500;
+        border-radius: var(--radius-md);
+        transition: background-color var(--transition-base);
+    }
+
+    .mobileLink:hover {
+        background-color: var(--color-gray-50);
+    }
+
+    .mobileCTA {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        margin-top: var(--spacing-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    .logoTitle {
+        font-size: 1.25rem;
+    }
+
+    .logoSubtitle {
+        font-size: 0.65rem;
+    }
+}

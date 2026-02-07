@@ -1,0 +1,286 @@
+.businessesPage {
+    background: var(--bg-primary);
+}
+
+.hero {
+    background: linear-gradient(135deg, rgba(0, 84, 166, 0.92) 0%, rgba(255, 114, 0, 0.88) 100%),
+        url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&q=80') center/cover;
+    color: white;
+    padding: 120px 0 80px;
+    text-align: center;
+    position: relative;
+    background-attachment: fixed;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.heroSubtitle {
+    font-size: 20px;
+    opacity: 0.9;
+    margin-bottom: 24px;
+}
+
+.heroDescription {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+.heroButtons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.industries {
+    padding: 80px 0;
+}
+
+.sectionTitle {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 16px;
+    color: var(--text-primary);
+}
+
+.sectionSubtitle {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 48px;
+    font-size: 18px;
+}
+
+.industryGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.industryCard {
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.industryCard:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-md);
+}
+
+.industryIcon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.industryCard h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.industryHindi {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.serviceList {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0;
+    text-align: left;
+}
+
+.serviceList li {
+    padding: 8px 0;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-color);
+    font-size: 14px;
+}
+
+.serviceList li:last-child {
+    border-bottom: none;
+}
+
+.industryLink {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 16px;
+    transition: color 0.3s;
+}
+
+.industryLink:hover {
+    color: var(--secondary-color);
+}
+
+.benefits {
+    padding: 80px 0;
+    background: var(--bg-secondary);
+}
+
+.benefitsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.benefitCard {
+    background: white;
+    padding: 40px 24px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.benefitIcon {
+    width: 60px;
+    height: 60px;
+    background: var(--accent-lightest);
+    color: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 24px;
+}
+
+.benefitCard h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.benefitHindi {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.benefitDescription {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.howItWorks {
+    padding: 80px 0;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin-top: 48px;
+    flex-wrap: wrap;
+}
+
+.step {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    text-align: center;
+    padding: 32px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+}
+
+.stepNumber {
+    width: 60px;
+    height: 60px;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 auto 24px;
+}
+
+.step h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+
+.step p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.stepArrow {
+    font-size: 32px;
+    color: var(--primary-color);
+    font-weight: 300;
+}
+
+.cta {
+    padding: 80px 0;
+    background: var(--accent-lightest);
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+.cta p {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 100px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .heroDescription {
+        font-size: 16px;
+    }
+
+    .sectionTitle {
+        font-size: 28px;
+    }
+
+    .industryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .stepArrow {
+        transform: rotate(90deg);
+    }
+
+    .steps {
+        flex-direction: column;
+    }
+}

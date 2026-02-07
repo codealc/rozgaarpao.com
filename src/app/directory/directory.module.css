@@ -1,0 +1,198 @@
+.directoryPage {
+    background: var(--bg-primary);
+    min-height: 100vh;
+}
+
+.hero {
+    background: linear-gradient(135deg, rgba(30, 64, 175, 0.90) 0%, rgba(124, 58, 237, 0.88) 100%),
+        url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=1920&q=80') center/cover;
+    color: white;
+    padding: 120px 0 80px;
+    text-align: center;
+    position: relative;
+    background-attachment: fixed;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.heroDescription {
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.95;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.sectionTitle {
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 48px;
+    color: var(--text-primary);
+}
+
+.cityGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.cityCard {
+    background: white;
+    padding: 32px 24px;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.cityCard:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-color);
+}
+
+.cityIcon {
+    font-size: 40px;
+    margin-bottom: 16px;
+}
+
+.cityCard h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.cityHindi {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.workerCount {
+    display: inline-block;
+    padding: 6px 16px;
+    background: var(--accent-lightest);
+    color: var(--primary-color);
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.typeGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.typeCard {
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    text-decoration: none;
+    transition: all 0.3s;
+    border-left: 4px solid var(--primary-color);
+}
+
+.typeCard:hover {
+    transform: translateX(4px);
+    box-shadow: var(--shadow-md);
+}
+
+.typeCard h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.typeHindi {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.count {
+    display: inline-block;
+    color: var(--secondary-color);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.quickLinks {
+    padding: 80px 0;
+    background: var(--bg-secondary);
+}
+
+.linksGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 32px;
+}
+
+.linkCard {
+    background: white;
+    padding: 40px 24px;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.linkCard:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.linkIcon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.linkCard h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.linkCard p {
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 100px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .sectionTitle {
+        font-size: 28px;
+    }
+
+    .cityGrid,
+    .typeGrid,
+    .linksGrid {
+        grid-template-columns: 1fr;
+    }
+}
