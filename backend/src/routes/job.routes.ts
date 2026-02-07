@@ -12,7 +12,8 @@ router.post('/', protect, authorize('client', 'admin'), async (req: AuthRequest,
     try {
         const job = await Job.create({
             ...req.body,
-            clientId: req.user._id
+            clientId: req.user._id,
+            status: 'open' // ensure frontend-visible
         });
 
         res.status(201).json({
