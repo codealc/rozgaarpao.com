@@ -1,6 +1,5 @@
-const API_URL =
-  process.env.NEXT_PUBLIC_API_URL ??
-  "https://rozgaarpao-com.onrender.com/api";
+// 🚨 TEMP FIX: hard-code production API
+const API_URL = "https://rozgaarpao-com.onrender.com/api";
 
 // ---------- OTP ----------
 export const sendOtp = async (phone: string) => {
@@ -16,6 +15,7 @@ export const sendOtp = async (phone: string) => {
   }
   return data;
 };
+
 export const verifyOtp = async (
   phone: string,
   otp: string,
@@ -55,7 +55,8 @@ export const registerWorker = async (
   }
   return data;
 };
-// ---------- Jobs (✅ FIX ADDED HERE) ----------
+
+// ---------- Jobs ----------
 export const getAllJobs = async (filters?: Record<string, any>) => {
   const params = new URLSearchParams(filters || {});
   const response = await fetch(`${API_URL}/jobs?${params}`);
@@ -66,7 +67,5 @@ export const getAllJobs = async (filters?: Record<string, any>) => {
     throw new Error(data.message || "Failed to fetch jobs");
   }
 
-  // 🔥 THIS IS THE FIX
-  return data.jobs; // <-- always return ARRAY
+  return data.jobs;
 };
-
