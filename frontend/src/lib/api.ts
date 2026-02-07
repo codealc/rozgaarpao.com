@@ -1,4 +1,4 @@
-const API_URL =  "https://rozgaarpao-com.onrender.com/api";
+const API_URL ="https://rozgaarpao-com.onrender.com/api";
 
 export const sendOtp = async (phone: string) => {
     const response = await fetch(`${API_URL}/auth/send-otp`, {
