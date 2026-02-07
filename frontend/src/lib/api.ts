@@ -16,22 +16,6 @@ export const sendOtp = async (phone: string) => {
   }
   return data;
 };
-// ---------- Jobs (✅ FIX ADDED HERE) ----------
-export const getAllJobs = async (filters?: Record<string, any>) => {
-  const params = new URLSearchParams(filters || {});
-  const response = await fetch(`${API_URL}/jobs?${params}`);
-
-  const data = await response.json();
-
-  if (!response.ok || !data.success) {
-    throw new Error(data.message || "Failed to fetch jobs");
-  }
-
-  // 🔥 THIS IS THE FIX
-  return data.jobs; // <-- always return ARRAY
-};
-
-
 export const verifyOtp = async (
   phone: string,
   otp: string,
@@ -71,3 +55,18 @@ export const registerWorker = async (
   }
   return data;
 };
+// ---------- Jobs (✅ FIX ADDED HERE) ----------
+export const getAllJobs = async (filters?: Record<string, any>) => {
+  const params = new URLSearchParams(filters || {});
+  const response = await fetch(`${API_URL}/jobs?${params}`);
+
+  const data = await response.json();
+
+  if (!response.ok || !data.success) {
+    throw new Error(data.message || "Failed to fetch jobs");
+  }
+
+  // 🔥 THIS IS THE FIX
+  return data.jobs; // <-- always return ARRAY
+};
+
