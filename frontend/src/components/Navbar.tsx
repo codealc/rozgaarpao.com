@@ -28,15 +28,12 @@ export default function Navbar() {
                         <div className={styles.navGroup}>
                             <Link href="/businesses" className={styles.navLink}>
                                 Businesses
-                                <span className="hindi-text"> | व्यापार</span>
                             </Link>
                             <Link href="/job-seekers" className={styles.navLink}>
                                 Job Seekers
-                                <span className="hindi-text"> | नौकरी</span>
                             </Link>
                             <Link href="/directory" className={styles.navLink}>
                                 Directory
-                                <span className="hindi-text"> | निर्देशिका</span>
                             </Link>
                             <Link href="/about" className={styles.navLink}>
                                 About
@@ -49,14 +46,14 @@ export default function Navbar() {
 
                     {/* CTA Buttons */}
                     <div className={styles.navActions}>
-                        <Link href="/find-workers" className="btn btn-primary">
+                        <Link href="/login" className={styles.loginLink}>
+                            Login
+                        </Link>
+                        <Link href="/find-workers" className="btn btn-primary btn-sm">
                             Find Workers
                         </Link>
-                        <Link href="/find-work" className="btn btn-secondary">
+                        <Link href="/find-work" className="btn btn-secondary btn-sm">
                             Find Work
-                        </Link>
-                        <Link href="/login" className="btn btn-primary">
-                            Join Us
                         </Link>
                     </div>
 

@@ -62,7 +62,7 @@
 .navGroup {
     display: flex;
     align-items: center;
-    gap: 2.5rem;
+    gap: 1.5rem;
 }
 
 .navLink {
@@ -80,9 +80,22 @@
 
 .navActions {
     display: flex;
-    gap: var(--spacing-sm);
+    gap: 1rem;
     flex-shrink: 0;
     align-items: center;
+}
+
+.loginLink {
+    color: var(--color-gray-700);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    transition: color 0.2s;
+}
+
+.loginLink:hover {
+    color: var(--color-primary);
 }
 
 /* Join Us Button */
