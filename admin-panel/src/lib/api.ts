@@ -1,4 +1,4 @@
-const API_URL = https://rozgaarpao-com.onrender.com/api;
+const API_URL = "https://rozgaarpao-com.onrender.com/api";
 
 class ApiClient {
     private getAuthHeaders(): HeadersInit {
